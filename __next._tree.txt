@@ -1,0 +1,10 @@
+:HL["/honey-skin-social-staging/_next/static/chunks/0520l019hdo5j.css","style"]
+:HL["/honey-skin-social-staging/_next/static/media/0d4a614974688ab6-s.p.1li2q3r2eiy_u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/honey-skin-social-staging/_next/static/media/65341aea9fb91af5-s.p.1dqa_6e_ad4sj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/honey-skin-social-staging/_next/static/media/c7dac3dcfdb5e128-s.p.0dhaz04vjmr2w.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/honey-skin-social-staging/_next/static/media/f930139f24b0a17f-s.p.2w0lnotpt__ns.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/honey-skin-social-staging/svg/heart-outline-small.svg","image"]
+:HL["/honey-skin-social-staging/svg/sparkle-alt.svg","image"]
+:HL["/honey-skin-social-staging/svg/sparkle.svg","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"0avSnqDmq2kNw2Xbm4vt7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
